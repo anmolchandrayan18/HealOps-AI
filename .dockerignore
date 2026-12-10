@@ -1,0 +1,43 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Source control and editor metadata
+.git/
+.vscode/
+.idea/
+
+# Secrets and local Streamlit settings
+.env
+.env.*
+.streamlit/
+**/secrets.toml
+
+# Logs, temporary files, and operating-system artifacts
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Tool caches and generated build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+build/
+dist/
+
+# Keep model.joblib in the build context; the app needs it at runtime.
