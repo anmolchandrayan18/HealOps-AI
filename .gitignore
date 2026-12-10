@@ -1,0 +1,33 @@
+# Python environments and bytecode
+.venv/
+**/__pycache__/
+*.py[cod]
+
+# Local logs, environment variables, and Streamlit secrets
+*.log
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
